@@ -1,0 +1,33 @@
+{
+  "name": "walking-in-crap",
+  "version": "1.0.0",
+  "description": "",
+  "keywords": [],
+  "homepage": "https://github.com/MatheusCamacho/walking-in-crap-main#readme",
+  "bugs": {
+    "url": "https://github.com/MatheusCamacho/walking-in-crap-main/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/MatheusCamacho/walking-in-crap-main.git"
+  },
+  "license": "ISC",
+  "author": "",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "dev": "ts-node src/Main.ts",
+    "build": "tsc",
+    "start": "node dist/Main.js"
+  },
+  "dependencies": {
+    "@faker-js/faker": "^10.1.0",
+    "prompt-sync": "^4.2.0"
+  },
+  "devDependencies": {
+    "@types/node": "^24.9.2",
+    "@types/prompt-sync": "^4.2.3",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.9.3"
+  }
+}
